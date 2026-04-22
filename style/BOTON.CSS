@@ -1,0 +1,378 @@
+:root {
+    --neon-color: #ff00ff;
+    --background-color: #0d001a;
+}
+
+#verCredencialBtn {
+    padding: 15px 30px;
+    background: rgba(13, 0, 26, 0.8);
+    color: white;
+    border: 2px solid var(--neon-color);
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 10px var(--neon-color);
+    transition: all 0.3s ease;
+    /* MODIFICADO: Cambiado a relative para que se vea bajo el texto del header si es necesario */
+    position: relative;
+    margin-top: 20px;
+    z-index: 5;
+}
+
+/* MODIFICADO: Contenedor como Modal de pantalla completa */
+#contenedorCredencial {
+    display: none;
+    position: fixed;
+    /* Fijo para que no se mueva con el scroll */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.85);
+    /* Fondo oscuro para resaltar la tarjeta */
+    z-index: 1000;
+    /* Prioridad máxima sobre todo el diseño */
+    justify-content: center;
+    /* Centrado horizontal */
+    align-items: center;
+    /* Centrado vertical */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* MODIFICADO: Clase para mostrar con Flexbox */
+#contenedorCredencial.show {
+    display: flex;
+    opacity: 1;
+}
+
+/* MODIFICADO: Ajuste de tamaño de la tarjeta para legibilidad */
+.cards {
+    width: 90%;
+    /* Responsive */
+    max-width: 450px;
+    /* Tamaño máximo */
+    min-height: 260px;
+    background: linear-gradient(135deg, rgba(40, 0, 80, 0.95), rgba(20, 0, 40, 1));
+    border-radius: 15px;
+    border: 1px solid var(--neon-color);
+
+    overflow: hidden;
+    color: #d8cfff;
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    /* MODIFICADO: Importante para que el padding no rompa el ancho */
+}
+
+/* MODIFICADO: Asegurar que el contenido no se amontone */
+.content {
+    display: flex;
+    gap: 20px;
+    /* Espacio entre foto e info */
+    align-items: center;
+    margin: 15px 0;
+}
+
+.photo-container {
+    width: 100px;
+    /* Un poco más grande */
+    height: 100px;
+    flex-shrink: 0;
+    /* Evita que se aplaste */
+    border-radius: 50%;
+    border: 2px solid var(--neon-color);
+    background-image: url('https://i.imgur.com/8Q4P5X5.png');
+    background-size: cover;
+    box-shadow: 0 0 15px var(--neon-color);
+}
+
+.details {
+    flex-grow: 1;
+    /* Ocupa el resto del espacio */
+    font-size: 0.85rem;
+}
+
+/* Efecto de líneas de escaneo y fondo */
+.card-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(rgba(255, 0, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 0, 255, 0.05) 1px, transparent 1px);
+    background-size: 10px 10px;
+    z-index: -1;
+}
+
+/* Cabecera */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 0, 255, 0.4);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.title {
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+    text-shadow: 0 0 5px var(--neon-color);
+}
+
+.subtitle {
+    font-size: 0.7rem;
+    color: #b58fff;
+}
+
+/* Sección de foto e info */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.photo-container {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid var(--neon-color);
+    background-image: url('../img/avatar.png');
+    /* Avatar genérico */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 0 15px var(--neon-color);
+}
+
+/* Efecto de hexágonos alrededor de la foto (un detalle simple) */
+.photo-hex {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    opacity: 0.1;
+    background-image: radial-gradient(circle, var(--neon-color) 1px, transparent 1px);
+    background-size: 10px 10px;
+}
+
+.details {
+    width: calc(100% - 100px);
+    font-size: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.name {
+    color: #dcd0ff;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(255, 0, 255, 0.3);
+    padding-bottom: 2px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+}
+
+.detail-label {
+    color: #a382e6;
+    width: 70px;
+    font-weight: 500;
+}
+
+.detail-value {
+    color: #d8cfff;
+    flex-grow: 1;
+}
+
+/* Sección de pie con QR y Barras */
+.footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-top: 5px;
+    border-top: 1px solid rgba(255, 0, 255, 0.4);
+}
+
+.tech-pro-text {
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px var(--neon-color);
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: rgba(0, 255, 0, 0.2);
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    font-size: 0.6rem;
+    padding: 2px 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 10px;
+    box-shadow: 0 0 5px #00ff00;
+}
+
+.id-and-barcodes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.id-text {
+    font-size: 0.7rem;
+    color: #dcd0ff;
+}
+
+.qr-and-barcode {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.qr-code {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    /* Simulación */
+    background-image: url('img');
+    /* Simple QR generation */
+    background-size: cover;
+    border-radius: 2px;
+}
+
+.barcode {
+    width: 100px;
+    height: 25px;
+    background-image: repeating-linear-gradient(90deg, #dcd0ff 0px, #dcd0ff 2px, transparent 2px, transparent 4px);
+    /* Simple barcode simulation */
+}
+
+/* Botón de cerrar para la credencial */
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    color: #dcd0ff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    text-shadow: 0 0 3px var(--neon-color);
+}
+
+.close-btn:hover {
+    color: white;
+    text-shadow: 0 0 5px var(--neon-color);
+}
+
+
+/* ========================= */
+/* 📱 RESPONSIVE MÓVILES */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    /* BOTÓN */
+    #verCredencialBtn {
+        width: 40%;
+        padding: 11px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    /* HEADER */
+    .title {
+        font-size: 1rem;
+    }
+
+    .subtitle {
+        font-size: 0.6rem;
+    }
+
+    .photo-container {
+        width: 70px;
+        height: 70px;
+    }
+
+    .details {
+        width: 100%;
+        font-size: 0.7rem;
+        align-items: center;
+    }
+
+    .detail-item {
+        justify-content: center;
+    }
+
+    .detail-label {
+        width: auto;
+        margin-right: 5px;
+    }
+
+    .tech-pro-text {
+        font-size: 0.7rem;
+        text-align: center;
+    }
+
+    .status-badge {
+        font-size: 0.55rem;
+    }
+
+    /* QR Y BARRAS */
+    .qr-and-barcode {
+        justify-content: center;
+    }
+
+    .barcode {
+        width: 80px;
+        height: 20px;
+    }
+
+    .qr-code {
+        width: 25px;
+        height: 25px;
+    }
+
+    .id-text {
+        font-size: 0.6rem;
+        text-align: center;
+    }
+}
+
+/* 📱 TARJETA TIPO CREDENCIAL */
+@media (max-width: 768px) {
+
+    .cards {
+        width: 95%;
+        max-width: 380px;
+
+        aspect-ratio: 1.7 / 1.4; /* 👈 PROPORCIÓN DE TARJETA */
+        /* puedes probar: 1.6 / 1 o 1.8 / 1 */
+
+        padding: 15px;
+    }
+
+}
+@media (max-width: 768px) {
+    .cards {
+        min-height: unset;
+    }
+}

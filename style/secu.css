@@ -1,0 +1,16 @@
+/* Esto separará las tarjetas entre sí */
+.education-card {
+    margin-bottom: 20px;
+    /* Espacio hacia abajo de cada tarjeta */
+}
+
+.secondary-edu {
+    /* Quitamos el margin-top anterior y usamos margin-bottom para consistencia */
+    margin-bottom: 30px !important;
+    padding: 30px 20px !important;
+}
+
+/* Para la última tarjeta de la sección, quitamos el margen para no arruinar el footer */
+.education-card:last-child {
+    margin-bottom: 0;
+}

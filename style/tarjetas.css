@@ -1,0 +1,331 @@
+body {
+    background-color: #0d0d12;
+    /* Fondo oscuro profundo */
+    color: #e0e0e0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    padding: 50px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Estilo general para todos los párrafos */
+p {
+    font-family: 'Inter', sans-serif;
+    /* Tipografía limpia y moderna */
+    line-height: 1.6;
+    /* Espaciado entre líneas para facilitar la lectura */
+    color: #e0e0e0;
+    /* Color gris claro para no cansar la vista */
+    margin-bottom: 1.2rem;
+    /* Espacio entre párrafos */
+    font-size: 1rem;
+    /* Tamaño base estándar */
+    text-align: justify;
+    /* Alineación justificada para un look más formal */
+    hyphens: auto;
+    /* Guiones automáticos para evitar huecos grandes */
+}
+
+/* Resaltado especial (opcional) para palabras clave dentro de párrafos */
+p strong {
+    color: #9d4edd;
+    /* Las negritas resaltarán en el morado de tu marca */
+    font-weight: 600;
+}
+
+/* Estilo para la frase inicial */
+.intro-text {
+    font-size: 1.1rem;
+    color: #b0b0b0;
+    margin-bottom: 40px;
+}
+
+/* Estilo para las nuevas introducciones */
+.section-intro {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Contenedor de la imagen: ajustamos el alto para que sea más flexible */
+.card-img-container {
+    width: 100%;
+    height: 180px;
+    /* Puedes subirlo un poco para que la imagen luzca más */
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    /* Fondo sutil por si la imagen es transparente */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    /* CAMBIO CLAVE: 'contain' asegura que la imagen se vea completa */
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto hover: suave y sin que se salga del contenedor */
+.card:hover .card-image {
+    transform: scale(1.05);
+}
+
+.highlight-purple {
+    color: #9d4edd;
+    /* Morado vibrante */
+    font-weight: bold;
+}
+
+/* Ajuste General para todos los títulos de sección */
+h2 {
+    font-size: 1.6rem;
+    color: #fff;
+    /* 100px arriba para separar de la info anterior, 30px abajo */
+    margin: 150px 0 30px 0;
+    border-left: 4px solid #9d4edd;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+}
+
+/* Si quieres que los Cursos se separen todavía más que Experiencias */
+#cursos-titulo {
+    /* Asumiendo que le pones id="cursos-titulo" en el HTML */
+    margin-top: 150px;
+}
+
+/* En caso de que no uses IDs, este selector le da más aire a la sección de abajo */
+.grid-cards+h2 {
+    margin-top: 130px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    /* Aumentado ligeramente para el brillo */
+}
+
+/* La Card con efecto Neón Giratorio */
+.card {
+    position: relative;
+    padding: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    /* Crucial para que el neón no se salga */
+    background: rgba(255, 255, 255, 0.03);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+/* El elemento que crea la luz giratoria */
+.card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(transparent,
+            transparent,
+            transparent,
+            #9d4edd
+            /* Color morado neón */
+        );
+    animation: rotateNeon 4s linear infinite;
+    z-index: 0;
+}
+
+/* Capa interior para el fondo oscuro y grosor del borde */
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    /* Este es el grosor del marco neón */
+    background: #0d0d12;
+    border-radius: 6px;
+    z-index: 0;
+}
+
+/* Asegura que el contenido esté por encima del efecto */
+.card>* {
+    position: relative;
+    z-index: 1;
+}
+
+/* Etiquetas (Fechas/Cursos) ajustadas al contenido */
+.badge {
+    background-color: #9d4edd;
+    /* Fondo Morado */
+    color: #ffffff;
+    /* Letras Blancas */
+    /* Ajustes de tamaño */
+    display: inline-flex;
+    /* Alinea contenido y se ajusta al ancho del texto */
+    width: fit-content;
+    /* FUERZA a que solo ocupe el ancho necesario */
+    padding: 2px 10px;
+    /* 2px arriba/abajo, 10px a los lados para que no esté pegado */
+    border-radius: 4px;
+    /* Bordes ligeramente redondeados */
+    font-weight: 800;
+    /* Un poco más negrita para legibilidad */
+    font-size: 0.65rem;
+    /* Tamaño pequeño y elegante */
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    align-self: flex-start;
+    /* Evita que otros estilos lo estiren */
+}
+
+.card-title {
+    font-size: 1.25rem;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card-desc {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Línea decorativa inferior */
+.line {
+    height: 1px;
+    background: linear-gradient(90deg, rgba(157, 78, 221, 0.5), transparent);
+    width: 60%;
+    margin-top: 20px;
+}
+
+/* Animación de rotación del neón */
+@keyframes rotateNeon {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Cambio al pasar el mouse */
+.card:hover::before {
+    animation-duration: 1.5s;
+    /* El neón gira más rápido */
+    background: conic-gradient(transparent,
+            #34f323,
+            #4edd4e);
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE MÓVILES */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 25px 15px;
+        /* menos espacio lateral */
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    .intro-text {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+        /* Aumentamos el margen superior en móvil para que no se pegue */
+        /* 70px arriba, 20px abajo */
+        margin: 150px 0 20px 0;
+        padding-left: 10px;
+    }
+
+    /* Separación extra específica para la sección de Cursos en móvil */
+    /* Esto busca el segundo H2 (Cursos) y le da más aire */
+    h2:nth-of-type(2) {
+        margin-top: 100px;
+    }
+
+    /* Si quieres que los Cursos se separen todavía más que Experiencias */
+    #cursos-titulo {
+        /* Asumiendo que le pones id="cursos-titulo" en el HTML */
+        margin-top: 150px;
+    }
+
+    /* GRID → UNA COLUMNA */
+    .grid-cards {
+        grid-template-columns: 1fr;
+        /* 👈 clave */
+        gap: 20px;
+    }
+
+    /* CARDS */
+    .card {
+        padding: 20px;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+    .card-desc {
+        font-size: 0.9rem;
+    }
+
+    .badge {
+        font-size: 0.6rem;
+        padding: 2px 8px;
+    }
+
+    .line {
+        width: 80%;
+    }
+}
+
+
+/* 📱 TELÉFONOS PEQUEÑOS */
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card-title {
+        font-size: 1rem;
+    }
+
+    .card-desc {
+        font-size: 0.85rem;
+    }
+
+}

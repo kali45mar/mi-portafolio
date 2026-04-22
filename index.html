@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Ibrahim Memon</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/inf-bienvenida.css">
+    <link rel="stylesheet" href="style/tarjetas.css">
+    <link rel="stylesheet" href="style/PERSONAL.CSS">
+    <link rel="stylesheet" href="style/BOTON.CSS">
+    <link rel="stylesheet" href="style/tecnico.css">
+    <link rel="stylesheet" href="style/contactos.css">
+    <link rel="stylesheet" href="style/LOGO.CSS">
+    <link rel="stylesheet" href="style/ESTUDIOS.CSS">
+    <link rel="stylesheet" href="style/secu.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="img/LOGO.png">
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                ☰
+            </div>
+            <nav id="navMenu">
+                <a href="#home">INICIO</a>
+                <a href="#sobre-mi">SOBRE MI</a>
+                <a href="#experiencia">EXPERIENCIA</a>
+                <a href="#cursos">CURSOS</a>
+                <a href="#estudios">ESTUDIOS</a>
+                <a href="#contacto">CONTACTO</a>
+            </nav>
+        </header>
+
+        <section class="intro-section" id="home">
+            <div class="memoji-container">
+                <img src="img/avatar.png" alt="Avatar">
+            </div>
+            <div class="text-cloud">
+                <p class="greeting">HOLA! YO SOY <span class="highlight">ROGELIO SANCHEZ GONZALEZ</span></p>
+                <h1 class="main-title">LICENCIADO EN INFORMATICA <br>ADMINISTRATIVA</h1>
+            </div>
+
+            <button id="verCredencialBtn">Ver Credencial</button>
+            <div id="contenedorCredencial">
+                <div class="cards">
+                    <div class="cards-bg"></div>
+                    <span class="close-btn" id="cerrarBtn">&times;</span>
+                    <div class="header">
+                        <div>
+                            <div class="title">IDENTIFICACIÓN DIGITAL</div>
+                            <div class="subtitle">PERFIL DE USUARIO</div>
+                        </div>
+                        <div class="id-text">ID: ALR-9876543210-2024</div>
+                    </div>
+                    <div class="content">
+                        <div class="photo-container">
+                            <div class="photo-hex"></div>
+                        </div>
+                        <div class="details">
+                            <div class="detail-item name">
+                                ROGELIO SANCHEZ GONZALEZ
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">EDAD:</span>
+                                <span class="detail-value" id="edad"></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">GÉNERO:</span>
+                                <span class="detail-value">MASCULINO</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">IDIOMA:</span>
+                                <span class="detail-value">ESPAÑOL (Nativo)</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">UBICACIÓN:</span>
+                                <span class="detail-value">TAMPAMOLON CORONA S.L.P, MÉXICO</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        <div>
+                            <div class="tech-pro-text">RSG PRO<span class="status-badge">ACTIVO</span></div>
+                        </div>
+                        <div class="qr-and-barcode">
+                            <div class="barcode"></div>
+                            <div class="qr-code"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="perfil-profesional"></section>
+
+        <section class="intro-section2" id="sobre-mi">
+            <p class="bien-text">
+                Apasionado por la tecnología y la innovación, con una mentalidad de aprendizaje autodidacta
+                y gran capacidad de adaptación a nuevos entornos. Siempre en busca de la eficiencia técnica
+                y la mantenibilidad del software. <span class="highlight-purple">Disfruta de la experiencia.</span>
+            </p>
+        </section>
+
+
+
+        <div class="containers">
+            <div class="main-title2">
+                <i class="fa-solid fa-screwdriver-wrench"></i> Perfil Técnico y Herramientas
+            </div>
+
+            <div class="cards2-grid">
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">OS Skills</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-display card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Sistemas Operativos</h3>
+                    </div>
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-brands fa-windows tool-icon"></i> <span>Manejo avanzado de
+                                <strong>Windows</strong> (ETC.).</span></li>
+                    </ul>
+                </div>
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">Ofimática</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-file-invoice card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Software de Productividad</h3>
+                    </div>
+                    <div class="level-container2">
+                        <span class="level-label">Nivel: Medio </span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-solid fa-box-archive tool-icon"></i> <span>Microsoft Office 365 Pro.</span>
+                        </li>
+                        <li><i class="fa-solid fa-file-excel tool-icon"></i> <span><strong>Excel:</strong> Macros, VBA y
+                                Power Pivot.</span></li>
+                        <li><i class="fa-solid fa-chart-simple tool-icon"></i> <span><strong>Power BI:</strong> Análisis
+                                de datos.</span></li>
+                    </ul>
+                </div>
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">Creative Design</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-palette card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Diseño Gráfico</h3>
+                    </div>
+
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-solid fa-file-image tool-icon"></i> <span><strong>Photoshop:</strong> Edición y
+                                retoque fotográfico.</span></li>
+                        <li><i class="fa-solid fa-bezier-curve tool-icon"></i> <span><strong>Corel Draw:</strong>
+                                Ilustración vectorial.</span></li>
+                        <li><i class="fa-solid fa-wand-magic-sparkles tool-icon"></i> <span><strong>Canva:</strong>
+                                Contenido visual dinámico.</span></li>
+                    </ul>
+                </div>
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">IT Support</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-headset card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Soporte y Remoto</h3>
+                    </div>
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-solid fa-desktop tool-icon"></i> <span>Conexión mediante
+                                <strong>TeamViewer</strong>.</span></li>
+
+
+                    </ul>
+                </div>
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">Development</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-code card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Lenguajes y Datos</h3>
+                    </div>
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-solid fa-database tool-icon"></i> <span><strong>SQL:</strong> Consultas
+                                complejas y Joins.</span></li>
+                        <li><i class="fa-brands fa-python tool-icon"></i> <span><strong>Python:</strong> Automatización
+                                de procesos.</span></li>
+                        <li><i class="fa-brands fa-java tool-icon"></i> <span><strong>Java:</strong> Lógica de
+                                programación.</span></li>
+                    </ul>
+                </div>
+
+                <div class="card2-tech">
+                    <span class="card2-tech-tag">Web Design</span>
+                    <div class="card2-tech-header">
+                        <i class="fa-solid fa-globe card-tech-icon-main"></i>
+                        <h3 class="card2-tech-main-title">Desarrollo Web</h3>
+                    </div>
+                    <ul class="card2-tech-list">
+                        <li><i class="fa-brands fa-html5 tool-icon"></i> <span>Estructura semántica con
+                                <strong>HTML5</strong>.</span></li>
+                        <li><i class="fa-brands fa-css3-alt tool-icon"></i> <span>Estilos y diseño con
+                                <strong>CSS3</strong>.</span></li>
+                        <li><i class="fa-solid fa-mobile-screen tool-icon"></i> <span>Enfoque en <strong>Diseño
+                                    Responsivo</strong>.</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="container" id="experiencia">
+            <h2>Experiencia</h2>
+            <p class="section-intro">
+                Mi trayectoria profesional se ha centrado en brindar soluciones técnicas integrales,
+                especializándome en la optimización de recursos tecnológicos y el soporte avanzado a usuarios finales.
+            </p>
+            <div class="grid-cards">
+                <div class="card">
+                    <div class="badge">Actual</div>
+                    <div class="card-img-container">
+                        <img src="imgcursos/1.png" alt="Instalaciones" class="card-image">
+                    </div>
+                    <span class="card-title">
+                        <i class="fas fa-laptop-code" style="color: #9d4edd; margin-right: 10px;">
+                        </i>INSTALACIONES Y SOFTWARE</span>
+                    <p class="card-desc">Implementación y configuración de sistemas operativos,
+                        paquetería de oficina y software especializado, asegurando el rendimiento
+                        óptimo del equipo.</p>
+                    <div class="line"></div>
+                </div>
+
+                <div class="card">
+                    <div class="badge">2023 - 2024</div>
+                    <div class="card-img-container">
+                        <img src="imgcursos/2.png" alt="Mantenimiento" class="card-image">
+                    </div>
+                    <span class="card-title">
+                        <i class="fas fa-tools" style="color: #9d4edd; margin-right: 10px;">
+                        </i>MANTENIMIENTO PREVENTIVO Y CORRECTIVO </span>
+                    <p class="card-desc">Diagnóstico y reparación de hardware, limpieza interna de
+                        componentes yresolución de fallas técnicas para prolongar la vida útil de
+                        los dispositivos.</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <h2 id="cursos">Cursos</h2>
+            <p class="section-intro">
+                Comprometido con el crecimiento constante, he complementado mi formación académica con
+                certificaciones que fortalecen mis habilidades blandas y mi dominio de entornos digitales.
+            </p>
+            <div class="grid-cards" id="cursos">
+                <div class="card">
+                    <div class="badge">Certificado</div>
+                    <div class="card-img-container">
+                        <img src="imgcursos/15.png" alt="SanaMente" class="card-image">
+                    </div>
+                    <span class="card-title">
+                        <i class="fas fa-hand-holding-heart" style="color: #9d4edd; margin-right: 10px;">
+                        </i>SanaMente LibreMente:jovenes por la paz y contra las adicciones</span>
+                    <p class="card-desc">Programa enfocado en el desarrollo humano, liderazgo social y
+                        la promoción de entornos saludables para la convivencia juvenil.</p>
+                    <div class="line"></div>
+                </div>
+
+                <div class="card">
+                    <div class="badge">Certificado</div>
+                    <div class="card-img-container">
+                        <img src="imgcursos/25.png" alt="Aprendizaje Autónomo" class="card-image">
+                    </div>
+                    <span class="card-title">
+                        <i class="fas fa-graduation-cap" style="color: #9d4edd; margin-right: 10px;">
+                        </i>Estrategias de Aprendizaje Autónomo en Entornos Digitales</span>
+                    <p class="card-desc">Desarrollo de habilidades para la gestión del conocimiento en
+                        plataformas digitales, optimizando la búsqueda y análisis de información técnica.</p>
+                    <div class="line"></div>
+                </div>
+                <div class="card">
+                    <div class="badge">Certificado</div>
+                    <div class="card-img-container">
+                        <img src="imgcursos/IA ORGA.png" alt="Aprendizaje Autónomo" class="card-image">
+                    </div>
+                    <span class="card-title">
+                        <i class="fas fa-graduation-cap" style="color: #9d4edd; margin-right: 10px;">
+                        </i>Inteligencia Artificial Aplicada a Negocios</span>
+                    <p class="card-desc">Desarrollo de habilidades en la inteligencia artificial influye en
+                        las decisiones que se toman dentro de una empresa o por qué cada vez más organizaciones</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </div>
+        <section class="education-section" id="estudios">
+            <div class="containers">
+                <div class="main-title2">
+                    <i class="fa-solid fa-graduation-cap"></i> Formación Académica Superior
+                </div>
+
+                <div class="education-card">
+                    <div class="edu-header">
+                        <div class="edu-logo">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h3 class="edu-degree">Licenciatura en Informática Administrativa</h3>
+                            <p class="edu-school">Universidad intercultural de San Luis Potosí campus Tancanhuitz</p>
+                            <span class="edu-date"><i class="fa-regular fa-calendar-days"></i> 2022 - 2026 |
+                                Titulado</span>
+                        </div>
+                    </div>
+
+                    <div class="edu-content">
+                        <div class="edu-description">
+                            <p>Formación orientada al diseño, implementación y gestión de infraestructuras tecnológicas
+                                para la toma de decisiones estratégicas. Especializado en el cierre de la brecha entre
+                                los objetivos de negocio y las soluciones.</p>
+                        </div>
+
+                        <div class="edu-grid-details">
+                            <div class="edu-column">
+                                <h4><i class="fa-solid fa-star"></i> Áreas de Especialidad</h4>
+                                <ul>
+                                    <li><strong>Gestión de Proyectos:</strong> Aplicación de metodologías para el ciclo
+                                        de vida del software.</li>
+                                    <li><strong>Inteligencia de Negocios:</strong> Análisis de datos para la
+                                        optimización de procesos.</li>
+                                    <li><strong>Seguridad de la Información:</strong> Implementación de protocolos de
+                                        protección de activos digitales.</li>
+                                </ul>
+                            </div>
+
+                            <div class="edu-column">
+                                <h4><i class="fa-solid fa-award"></i> Competencias Desarrolladas</h4>
+                                <div class="skill-tags">
+                                    <span class="tag">Auditoría Informática</span>
+                                    <span class="tag">Liderazgo de Equipos</span>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="education-card secondary-edu">
+            <div class="edu-header">
+                <div class="edu-logo mini">
+                    <i class="fa-solid fa-school"></i>
+                </div>
+                <div class="edu-info">
+                    <h3 class="edu-degree small">Bachillerato General</h3>
+                    <p class="edu-school">Centro de Bachillerato Comunitario Hernan Cortes</p>
+                    <span class="edu-date"><i class="fa-regular fa-calendar-days"></i> 2019 - 2022 | Certificado</span>
+                </div>
+            </div>
+            <div class="edu-content">
+                <div class="edu-description">
+                    <p>Esta etapa representó una base fundamental en mi formación, donde desarrollé el pensamiento
+                        analítico y la disciplina necesaria para los estudios superiores. Fue una experiencia de
+                        constante aprendizaje académico y personal, permitiéndome explorar mis primeros intereses
+                        profundos por la tecnología y la administración.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-card secondary-edu">
+            <div class="edu-header">
+                <div class="edu-logo mini">
+                    <i class="fa-solid fa-book"></i>
+                </div>
+                <div class="edu-info">
+                    <h3 class="edu-degree small">Educación Secundaria</h3>
+                    <p class="edu-school">Escuela Secundaria Tecnica No°19</p>
+                    <span class="edu-date"><i class="fa-regular fa-calendar-days"></i> 2016 - 2019 | Certificado</span>
+                </div>
+            </div>
+            <div class="edu-content">
+                <div class="edu-description">
+                    <p>Un periodo de formación inicial centrado en el desarrollo de valores, el trabajo colaborativo y
+                        la curiosidad intelectual. Esta experiencia de aprendizaje sentó las bases de mi responsabilidad
+                        y compromiso, fomentando el interés por comprender el mundo digital que nos rodea.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footerS" id="contacto">
+            <h2 class="footer-titleS">CONTACTAME POR MIS REDES SOCIALES</h2>
+
+            <!-- partículas -->
+            <div class="particles1"></div>
+
+            <div class="social-icons2">
+                <a href="https://www.instagram.com/roysan279?igsh=MTZ4b2QycWF6bXR3eQ==" class="icon instagram"
+                    data-name="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@roy.san3?_r=1&_t=ZS-95NxyigFAur" class="icon tiktok"
+                    data-name="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://wa.me/4891200443" class="icon whatsapp" data-name="WhatsApp"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://www.facebook.com/share/1XYtTrAh5R/" class="icon facebook" data-name="Facebook"><i
+                        class="fab fa-facebook"></i></a>
+            </div>
+
+            <p class="footer-copy3"> ©2026 RogelioSahezGlez | Los derechos reservados</p>
+        </footer>
+
+
+        <script src="java/edad.js"></script>
+        <script src="java/tarjeta.js"></script>
+        <script src="java/menu.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,336 @@
+/* --- ESTILOS GENERALES Y RESET --- */
+:root {
+    --bg-color: #0b0213;
+    --primary-purple: #630de4dc;
+    --text-main: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.7);
+    --card-bg: rgba(60, 42, 109, 0.2);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --fb-blue: #2059d4;
+}
+
+/* Agrega esto a tu CSS general */
+html {
+    scroll-behavior: smooth;
+    /* Para que el movimiento sea fluido */
+    scroll-padding-top: 100px;
+    /* AJUSTA ESTO: Pon aquí la altura aproximada de tu header */
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: white;
+    min-height: 100vh;
+    /* EFECTO DE ILUMINACIÓN AQUÍ */
+    background-color: var(--bg-color);
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(118, 50, 219, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 10%, rgba(146, 73, 214, 0.1) 0%, transparent 30%),
+        radial-gradient(circle at 50% 50%, rgba(90, 61, 168, 0.05) 0%, transparent 50%);
+    background-attachment: fixed;
+    /* Mantiene las luces quietas al hacer scroll */
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Asegúrate de tener un color de fondo, si no, el desenfoque no se notará */
+
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 500;
+}
+
+/* SECCIÓN PRINCIPAL CENTRADA */
+.intro-section {
+    display: flex;
+    justify-content: center;
+    /* centra horizontal */
+    align-items: center;
+    /* centra vertical */
+    height: 60vh;
+    /* ocupa casi toda la pantalla */
+    gap: 40px;
+    /* espacio entre avatar y texto */
+    padding: 0 40px;
+}
+
+/* --- AVATAR CON EL ESTILO QUE PEDISTE (CORREGIDO) --- */
+.memoji-container img {
+    width: 220px;
+    /* Tamaño un poco más grande para notar el efecto */
+    height: 220px;
+    object-fit: cover;
+
+    /* Borde grueso blanco tipo "pincelada" */
+    border: 8px solid rgba(255, 255, 255, 0.9);
+
+    /* Aplicamos la animación de movimiento irregular */
+    animation: morph-blob 6s ease-in-out infinite;
+
+    /* Brillo sutil para que resalte más */
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* TEXTO */
+.text-cloud {
+    max-width: 500px;
+}
+
+.greeting {
+    font-size: 20px;
+    color: #fffdfd;
+}
+
+.highlight {
+    color: #9731f7;
+}
+
+.role-desc {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.main-title {
+    font-size: 28px;
+    font-weight: 700;
+
+}
+
+
+/* --- ANIMACIÓN KEYFRAMES (Corregido para seguir tu dibujo) --- */
+
+@keyframes morph-blob {
+    0% {
+        /* Inicio: Cabeza ancha, cintura leve y base irregular */
+        border-radius: 40% 60% 40% 60% / 70% 30% 70% 30%;
+    }
+
+    25% {
+        /* Movimiento: Se expande un poco a la derecha manteniendo la parte superior pesada */
+        border-radius: 35% 45% 60% 80% / 30% 25% 35% 20%;
+    }
+
+    50% {
+        /* Cambio: Se acentúa la base y los bordes laterales cambian de lado */
+        border-radius: 45% 55% 55% 45% / 40% 65% 35% 60%;
+    }
+
+    75% {
+        /* Regreso gradual: Se ensancha de nuevo arriba para preparar el ciclo */
+        border-radius: 20% 10% 15% 15% / 15% 15% 15% 15%;
+    }
+
+    100% {
+        /* Cierre: Igual al 0% para una transición fluida */
+        border-radius: 40% 60% 40% 60% / 70% 30% 70% 30%;
+    }
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE PARA MÓVILES */
+/* ========================= */
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        /* Se mantiene oculto hasta que se active */
+        flex-direction: column;
+        /* Alinea los elementos en vertical */
+        align-items: center;
+        /* Centra los enlaces horizontalmente */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(20, 0, 40, 0.98);
+        /* Un poco más opaco para legibilidad */
+        padding: 30px 0;
+        /* Espaciado arriba y abajo del bloque de menú */
+        border-radius: 0 0 15px 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    }
+
+    /* ESTO ES LO NUEVO: Estilo para cada enlace en móvil */
+    nav a {
+        margin: 15px 0;
+        /* Espacio vertical entre cada botón */
+        font-size: 1.2rem;
+        /* Un poco más grande para facilitar el toque con el dedo */
+        width: 100%;
+        /* Ocupa el ancho para que el área de clic sea mayor */
+        text-align: center;
+        margin-left: 0;
+        /* Quitamos el margen izquierdo que tenías en desktop */
+    }
+
+    /* Asegurar que se muestre como flex cuando esté activo */
+    #navMenu.active {
+        display: flex !important;
+    }
+
+    /* 2. Aseguramos que el header sea el punto de referencia */
+    header {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        z-index: 1000;
+
+        /* Fondo sólido para que no se trasluzca el texto */
+    }
+
+    /* 3. El padding del HTML para el scroll */
+    html {
+        scroll-padding-top: 80px;
+        /* Ajusta según el alto de tu header */
+    }
+
+    /* SECCIÓN PRINCIPAL */
+    .intro-section {
+        flex-direction: column;
+        /* 👈 cambia a vertical */
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    /* AVATAR */
+    .memoji-container img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* TEXTO */
+    .text-cloud {
+        max-width: 100%;
+    }
+
+    .greeting {
+        font-size: 16px;
+    }
+
+    .main-title {
+        font-size: 16px;
+        white-space: normal;
+        /* 👈 permite saltos */
+    }
+
+    .role-desc {
+        font-size: 14px;
+    }
+
+}
+
+
+/* 📱 TELÉFONOS PEQUEÑOS */
+@media (max-width: 480px) {
+
+    .memoji-container img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .main-title {
+        font-size: 13px;
+    }
+
+    .greeting {
+        font-size: 14px;
+    }
+
+}
+
+nav {
+    backdrop-filter: blur(10px);
+}
+
+/* LOGO */
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ICONO HAMBURGUESA (oculto en desktop) */
+.menu-toggle {
+    color: #9d4edd;
+    /* morado neón */
+    transition: 0.3s;
+}
+
+.menu-toggle:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #9d4edd;
+}
+
+.menu-toggle.active {
+    color: #ff4d4d;
+    /* rojo cuando es X */
+    text-shadow: 0 0 8px #ff4d4d;
+}
+
+/* NAV NORMAL (desktop) */
+nav {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+nav.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 🔹 Estilo por defecto (móvil) */
+#menuToggle {
+    display: block;
+}
+
+#navMenu {
+    display: none;
+}
+
+#navMenu.active {
+    display: block;
+}
+
+/* 🔥 MODO COMPUTADORA */
+@media (min-width: 768px) {
+
+    #menuToggle {
+        display: none;
+        /* ❌ oculta el icono */
+    }
+
+    #navMenu {
+        display: flex;
+        /* ✅ muestra el menú siempre */
+        position: static;
+        /* evita que flote */
+        opacity: 1;
+        /* 🔥 ESTO ARREGLA TODO */
+        transform: translateY(0);
+        /* 🔥 TAMBIÉN */
+    }
+}

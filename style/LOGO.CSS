@@ -1,0 +1,19 @@
+
+.logo img {
+    /* Tamaño ajustable: puedes cambiar 150px por el ancho que prefieras */
+    width: 80%;
+    max-width: 140px; 
+    
+    /* Mantiene la proporción de la imagen para que no se deforme */
+    height: auto;
+    
+    /* Suaviza los bordes si es necesario */
+    display: block;
+    
+    /* Efecto opcional: un ligero cambio al pasar el mouse */
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}

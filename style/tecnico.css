@@ -1,0 +1,164 @@
+:root {
+    --bg-color: #0d0d12;
+    --card-bg-color: #1a1a24;
+    --text-color: #e0e0e0;
+    --text-subtle: #a0a0b0;
+    --primary-purple: #9b4dca;
+    --border-color: #2a2a35;
+    --bar-bg: #333;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.containers {
+    max-width: 1200px;
+    margin: 50px auto 0;
+    /* 50px arriba, auto a los lados, 0 abajo */
+}
+
+/* TITULO PRINCIPAL E ICONO */
+.main-title2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.main-title2 i {
+    color: var(--primary-purple);
+}
+
+/* GRILLA AJUSTADA A 3 COLUMNAS */
+.cards2-grid {
+    display: grid;
+    /* Ajustamos el ancho mínimo a 300px para que quepan 3 en 1100px-1200px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    /* Reducido un poco el espacio para optimizar el ancho */
+}
+
+/* CARD PRINCIPAL */
+.card2-tech {
+    background-color: var(--card-bg-color);
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    height: 100%;
+    /* Asegura que todas tengan el mismo alto */
+    box-sizing: border-box;
+}
+
+.card2-tech:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-purple);
+}
+
+/* ETIQUETA SUPERIOR */
+.card2-tech-tag {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: rgba(155, 77, 202, 0.15);
+    color: var(--primary-purple);
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.card2-tech-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+/* ICONOS DE LOS TÍTULOS DE LAS CARDS */
+.card-tech-icon-main {
+    font-size: 1.5rem;
+    color: var(--primary-purple);
+}
+
+.card2-tech-main-title {
+    font-size: 15px;
+    /* Reducido un punto para evitar que el texto salte de línea en 3 columnas */
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* LISTADO DE HERRAMIENTAS */
+.card2-tech-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card2-tech-list li {
+    color: var(--text-subtle);
+    font-size: 13px;
+    /* Ajustado para mejor legibilidad en columnas estrechas */
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.4;
+}
+
+.tool-icon {
+    color: var(--text-color);
+    width: 18px;
+    text-align: center;
+    margin-top: 2px;
+}
+
+/* BARRAS DE PROGRESO */
+.level-container2 {
+    margin: 10px 0 15px 0;
+}
+
+.level-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--primary-purple);
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--bar-bg);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary-purple);
+}
+
+strong {
+    color: white;
+}
+
+/* Media query para asegurar que en tablets o laptops pequeñas se mantenga el orden */
+@media (max-width: 1024px) {
+    .cards2-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}

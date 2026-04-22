@@ -1,0 +1,42 @@
+/* Estilos para la sección de introducción */
+.bien-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #fdfcfc;
+}
+.bien-text {
+    text-wrap: balance; /* mejora la distribución del texto */
+}
+
+/* Clase específica para el texto en morado */
+.highlight-purple {
+    color: #8A2BE2;
+    /* Violeta/Morado */
+    font-weight: bold;
+}
+/* ========================= */
+/* 📱 RESPONSIVE TEXTO INTRO */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .bien-text {
+        max-width: 100%;       /* ocupa todo el ancho */
+        padding: 0 15px;       /* espacio lateral */
+        font-size: 1rem;       /* texto más cómodo */
+        line-height: 1.5;
+        text-align: center;    /* opcional, se ve mejor en móvil */
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .bien-text {
+        font-size: 0.95rem;
+        padding: 0 10px;
+    }
+
+}
